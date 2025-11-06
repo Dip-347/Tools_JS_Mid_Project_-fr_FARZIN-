@@ -137,12 +137,12 @@ closeCart.addEventListener("click", () => cartModal.classList.add("hidden"));
 // --- INIT ---
 fetchProducts();
 
-const overlay = document.getElementById("overlay");
-const iframe = document.getElementById("myVideo");
+// const overlay = document.getElementById("overlay");
+// const iframe = document.getElementById("myVideo");
 
-overlay.addEventListener("click", () => {
-  // Unmute and play using YouTube API
-  iframe.contentWindow.postMessage('{"event":"command","func":"unMute","args":""}', '*');
-  iframe.contentWindow.postMessage('{"event":"command","func":"playVideo","args":""}', '*');
-  overlay.style.display = "none"; // remove overlay
-});
+// overlay.addEventListener("click", () => {
+//   // Unmute and play using YouTube API
+//   iframe.contentWindow.postMessage('{"event":"command","func":"unMute","args":""}', '*');
+//   iframe.contentWindow.postMessage('{"event":"command","func":"playVideo","args":""}', '*');
+//   overlay.style.display = "none"; // remove overlay
+// });
